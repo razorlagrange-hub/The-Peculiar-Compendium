@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bestiary - The Peculiar Compendium</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="top">
+  <a href="index.html"><img src="logo.png" alt=""></a><a href="index.html" class="title">The Peculiar Compendium</a>
+  <div class="menu">
+    [ <a href="index.html">home</a> ]
+    [ <a href="bestiary.html">bestiary</a> ]
+    [ <a href="credits.html">credits</a> ]
+  </div>
+</div>
+
+<div class="win">
+  <div class="tbar">Bestiary <span></span></div>
+  <div class="wbody">
+    <h1>Bestiary</h1>
+
+    <div class="tools">
+      <div class="dd">
+        <button type="button" class="play" id="ddbtn">Filter &#9662;</button>
+        <div class="ddpanel" id="filter">
+          <label><input type="checkbox" value="organic"> Organic</label>
+          <label><input type="checkbox" value="vegetal"> Vegetal</label>
+          <label><input type="checkbox" value="humanoid"> Humanoid</label>
+          <label><input type="checkbox" value="colossal"> Colossal</label>
+          <label><input type="checkbox" value="artificial"> Artificial</label>
+          <label><input type="checkbox" value="entity"> Entity</label>
+          <label><input type="checkbox" value="divine"> Divine</label>
+          <label><input type="checkbox" value="environment"> Environment</label>
+          <label><input type="checkbox" value="wildlife"> Wildlife</label>
+          <button type="button" class="play" id="clear">Clear</button>
+        </div>
+      </div>
+      Sort by
+      <select id="sort">
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+        <option value="az">Name (A-Z)</option>
+        <option value="za">Name (Z-A)</option>
+      </select>
+    </div>
+
+    <div id="list"></div>
+  </div>
+</div>
+
+<div class="foot">last edited 28/11/2026</div>
+<script src="entries.js"></script>
+<script src="bestiary.js"></script>
+</body>
+</html>
